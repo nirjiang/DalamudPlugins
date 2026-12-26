@@ -1,0 +1,29 @@
+[
+    {
+        "Author":  "nirjiang",
+        "Name":  "便利小工具",
+        "InternalName":  "OpenTomestone",
+        "AssemblyVersion":  "1.4.0.0",
+        "Description":  "右鍵開啟 Tomestone、快捷面板 ESC 鎖定、敵人列表血量 %、招募黑名單標示。輸入 /minitools 開啟設定。",
+        "ApplicableVersion":  "any",
+        "Tags":  [
+                     "tomestone",
+                     "quick panel",
+                     "utility"
+                 ],
+        "DalamudApiLevel":  15,
+        "LoadRequiredState":  0,
+        "LoadSync":  false,
+        "CanUnloadAsync":  false,
+        "LoadPriority":  0,
+        "Punchline":  "可以個別開關的小功能合集",
+        "AcceptsFeedback":  true,
+        "RepoUrl":  "https://github.com/nirjiang/DalamudPlugins",
+        "DownloadLinkInstall":  "https://raw.githubusercontent.com/nirjiang/DalamudPlugins/main/OpenTomestone.zip",
+        "DownloadLinkUpdate":  "https://raw.githubusercontent.com/nirjiang/DalamudPlugins/main/OpenTomestone.zip",
+        "DownloadLinkTesting":  "https://raw.githubusercontent.com/nirjiang/DalamudPlugins/main/OpenTomestone.zip",
+        "LastUpdate":  1798303855,
+        "IsHide":  false,
+        "IsTestingExclusive":  false
+    }
+]

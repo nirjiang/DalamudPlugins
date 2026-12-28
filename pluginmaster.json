@@ -1,9 +1,9 @@
 [
     {
-        "Author":  "nirjiang",
+        "Author":  "Nir",
         "Name":  "便利小工具",
         "InternalName":  "OpenTomestone",
-        "AssemblyVersion":  "1.4.0.0",
+        "AssemblyVersion":  "1.4.0.1",
         "Description":  "右鍵開啟 Tomestone、快捷面板 ESC 鎖定、敵人列表血量 %、招募黑名單標示。輸入 /minitools 開啟設定。",
         "ApplicableVersion":  "any",
         "Tags":  [
@@ -22,7 +22,7 @@
         "DownloadLinkInstall":  "https://raw.githubusercontent.com/nirjiang/MiniTools/main/OpenTomestone.zip",
         "DownloadLinkUpdate":  "https://raw.githubusercontent.com/nirjiang/MiniTools/main/OpenTomestone.zip",
         "DownloadLinkTesting":  "https://raw.githubusercontent.com/nirjiang/MiniTools/main/OpenTomestone.zip",
-        "LastUpdate":  1798303855,
+        "LastUpdate":  1798460248,
         "IsHide":  false,
         "IsTestingExclusive":  false
     }

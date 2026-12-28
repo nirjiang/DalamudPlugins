@@ -30,8 +30,8 @@
         "Author":  "kawaii, NightmareXIV",
         "Name":  "AutoRetainer 繁體中文版",
         "InternalName":  "AutoRetainer",
-        "AssemblyVersion":  "4.6.2.42",
-        "Description":  "非官方繁體中文翻譯版，與原作者無關，問題請勿回報給原作者。內部名稱與官方版相同，安裝前請先移除官方版。\n原作：https://github.com/PunishXIV/AutoRetainer\n\nCollect and assign ventures to your retainers from the comfort of your bed.",
+        "AssemblyVersion":  "4.6.2.4301",
+        "Description":  "非官方繁體中文翻譯版，與原作者無關，問題請勿回報給原作者。對應官方 4.6.2.43，沿用原版的名稱與設定，不能與原版並存。\n安裝前先備份遊戲設定，並停用原版和開發版，重開遊戲前不要再啟用原版。\n移除繁中版後若要用回原版，請從官方來源重新安裝。\n原作：https://github.com/PunishXIV/AutoRetainer\n\nCollect and assign ventures to your retainers from the comfort of your bed.",
         "ApplicableVersion":  "any",
         "DalamudApiLevel":  15,
         "LoadRequiredState":  0,
@@ -45,7 +45,7 @@
         "DownloadLinkInstall":  "https://raw.githubusercontent.com/nirjiang/Private-Dalamud/main/AutoRetainer.zip",
         "DownloadLinkUpdate":  "https://raw.githubusercontent.com/nirjiang/Private-Dalamud/main/AutoRetainer.zip",
         "DownloadLinkTesting":  "https://raw.githubusercontent.com/nirjiang/Private-Dalamud/main/AutoRetainer.zip",
-        "LastUpdate":  1798460264,
+        "LastUpdate":  1798479777,
         "IsHide":  false,
         "IsTestingExclusive":  false
     }

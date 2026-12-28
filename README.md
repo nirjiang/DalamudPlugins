@@ -20,4 +20,4 @@ FFXIV Dalamud 插件，每個小功能都可以個別開關。
 
 ## 致謝
 
-敵人列表血量功能移植自 [NightmareXIV/EnmityHp](https://github.com/NightmareXIV/EnmityHp)。
+敵人列表血量功能移植自 [NightmareXIV/EnmityHp](https://github.com/NightmareXIV/EnmityHp)。    個人獨自維護至:https://github.com/nirjiang/EnmityHp

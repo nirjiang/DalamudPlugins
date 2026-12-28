@@ -13,7 +13,7 @@ FFXIV Dalamud 插件，每個小功能都可以個別開關。
 2. 在「Custom Plugin Repositories」貼上下面的網址，按 `+`，再按儲存
 
    ```
-   https://raw.githubusercontent.com/nirjiang/MiniTools/main/pluginmaster.json
+   https://raw.githubusercontent.com/nirjiang/Private-Dalamud/main/pluginmaster.json
    ```
 3. 輸入 `/xlplugins`，搜尋「便利小工具」並安裝
 4. 輸入 `/minitools` 開啟設定

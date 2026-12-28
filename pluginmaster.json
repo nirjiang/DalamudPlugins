@@ -25,5 +25,28 @@
         "LastUpdate":  1798460248,
         "IsHide":  false,
         "IsTestingExclusive":  false
+    },
+    {
+        "Author":  "kawaii, NightmareXIV",
+        "Name":  "AutoRetainer 繁體中文版",
+        "InternalName":  "AutoRetainer",
+        "AssemblyVersion":  "4.6.2.42",
+        "Description":  "非官方繁體中文翻譯版，與原作者無關，問題請勿回報給原作者。內部名稱與官方版相同，安裝前請先移除官方版。\n原作：https://github.com/PunishXIV/AutoRetainer\n\nCollect and assign ventures to your retainers from the comfort of your bed.",
+        "ApplicableVersion":  "any",
+        "DalamudApiLevel":  15,
+        "LoadRequiredState":  0,
+        "LoadSync":  false,
+        "CanUnloadAsync":  false,
+        "LoadPriority":  0,
+        "IconUrl":  "https://puni.sh/api/plugins/icon/24",
+        "Punchline":  "非官方繁體中文翻譯版：自動收取並派遣僱員探險。",
+        "AcceptsFeedback":  true,
+        "RepoUrl":  "https://github.com/PunishXIV/AutoRetainer",
+        "DownloadLinkInstall":  "https://raw.githubusercontent.com/nirjiang/MiniTools/main/AutoRetainer.zip",
+        "DownloadLinkUpdate":  "https://raw.githubusercontent.com/nirjiang/MiniTools/main/AutoRetainer.zip",
+        "DownloadLinkTesting":  "https://raw.githubusercontent.com/nirjiang/MiniTools/main/AutoRetainer.zip",
+        "LastUpdate":  1798460264,
+        "IsHide":  false,
+        "IsTestingExclusive":  false
     }
 ]

@@ -53,7 +53,7 @@
         "Author":  "Anomek",
         "Name":  "AnoMech",
         "InternalName":  "AnoMech",
-        "AssemblyVersion":  "0.5.3.3",
+        "AssemblyVersion":  "0.5.3.5",
         "MinimumDalamudVersion":  "15.0.3.5",
         "Description":  "Spawns fake party members and bosses client-side so you can practice raid mechanics without a full party.\n自製修改版",
         "ApplicableVersion":  "any",
@@ -77,10 +77,10 @@
         "Punchline":  "Another FFXIV mechanics simulator. Go to an inn and start practice.",
         "AcceptsFeedback":  true,
         "RepoUrl":  "https://github.com/nirjiang/AnoMech",
-        "DownloadLinkInstall":  "https://github.com/nirjiang/AnoMech/releases/download/v0.5.3.3/AnoMech.zip",
-        "DownloadLinkUpdate":  "https://github.com/nirjiang/AnoMech/releases/download/v0.5.3.3/AnoMech.zip",
-        "DownloadLinkTesting":  "https://github.com/nirjiang/AnoMech/releases/download/v0.5.3.3/AnoMech.zip",
-        "LastUpdate":  1798643868,
+        "DownloadLinkInstall":  "https://github.com/nirjiang/AnoMech/releases/download/v0.5.3.5/AnoMech.zip",
+        "DownloadLinkUpdate":  "https://github.com/nirjiang/AnoMech/releases/download/v0.5.3.5/AnoMech.zip",
+        "DownloadLinkTesting":  "https://github.com/nirjiang/AnoMech/releases/download/v0.5.3.5/AnoMech.zip",
+        "LastUpdate":  1798720047,
         "IsHide":  false,
         "IsTestingExclusive":  false
     }
